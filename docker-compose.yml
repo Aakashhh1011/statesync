@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: statesync-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: statesync
+      POSTGRES_PASSWORD: statesync_dev_password
+      POSTGRES_DB: statesync
+    ports:
+      - "5432:5432"
+    volumes:
+      - statesync_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U statesync -d statesync"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  statesync_pgdata:
