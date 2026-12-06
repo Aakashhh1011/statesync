@@ -1,0 +1,37 @@
+
+> @statesync/server@1.0.0 build
+> tsc -p tsconfig.json
+
+src/controllers/authController.ts(23,66): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/controllers/authController.ts(53,61): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/controllers/conflictController.ts(84,88): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/controllers/conflictController.ts(96,34): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/controllers/conflictController.ts(110,34): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/controllers/conflictController.ts(138,23): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/controllers/deviceController.ts(132,36): error TS7006: Parameter 'd' implicitly has an 'any' type.
+src/controllers/deviceController.ts(165,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/controllers/recoveryController.ts(76,53): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/controllers/recoveryController.ts(90,61): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/controllers/recoveryController.ts(125,23): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/controllers/stateController.ts(176,38): error TS7006: Parameter 'd' implicitly has an 'any' type.
+src/controllers/workspaceController.ts(38,39): error TS7006: Parameter 'ws' implicitly has an 'any' type.
+src/controllers/workspaceController.ts(66,53): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/controllers/workspaceController.ts(81,54): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/controllers/workspaceController.ts(91,67): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/prisma/seed.ts(45,52): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/services/syncService.ts(74,53): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/services/syncService.ts(81,59): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/services/syncService.ts(111,23): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/services/syncService.ts(147,53): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/services/syncService.ts(154,72): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/services/syncService.ts(184,23): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/services/syncService.ts(226,68): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/services/syncService.ts(235,63): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+src/services/syncService.ts(252,21): error TS2694: Namespace '"/Users/omkarnadhaakashm/StateSync/node_modules/.prisma/client/default".Prisma' has no exported member 'InputJsonValue'.
+npm error Lifecycle script `build` failed with error:
+npm error code 2
+npm error path /Users/omkarnadhaakashm/StateSync/server
+npm error workspace @statesync/server@1.0.0
+npm error location /Users/omkarnadhaakashm/StateSync/server
+npm error command failed
+npm error command sh -c tsc -p tsconfig.json
