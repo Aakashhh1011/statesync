@@ -6,7 +6,7 @@ import { prisma } from './client.js';
 
 async function seed() {
   const email = 'demo@statesync.dev';
-  const password = 'DemoPassword123!';
+  const password = 'Demo@12345';
   const passwordHash = await bcrypt.hash(password, 10);
 
   const user = await prisma.user.upsert({

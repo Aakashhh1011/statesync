@@ -98,7 +98,7 @@ export const LoginPage: React.FC = () => {
                 className="w-full text-xs"
                 onClick={() => {
                   setEmail('demo@statesync.dev');
-                  setPassword('DemoPassword123!');
+                  setPassword('Demo@12345');
                 }}
               >
                 Use Seeded Demo Credentials

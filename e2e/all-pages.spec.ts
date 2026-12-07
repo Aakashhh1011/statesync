@@ -25,9 +25,12 @@ test.describe('StateSync All 12 Pages & Console Health Verification', () => {
       page.getByText("Don't just save where users were.")
     ).toBeVisible();
 
-    // 2. Login Page
+    // 2. Login Page & Seeded Demo Credentials Button
     await page.goto('/login');
     await expect(page.getByText('Sign in to your account')).toBeVisible();
+    await page.getByRole('button', { name: 'Use Seeded Demo Credentials' }).click();
+    await expect(page.getByPlaceholder('you@company.com')).toHaveValue('demo@statesync.dev');
+    await expect(page.getByPlaceholder('••••••••')).toHaveValue('Demo@12345');
 
     // 3. Register Page & create account
     const email = `pages-${Date.now()}@statesync.test`;

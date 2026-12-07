@@ -98,7 +98,7 @@ npm run dev
 Run `npm run seed` to provision the repeatable evaluation account:
 
 - **Email:** `demo@statesync.dev`
-- **Password:** `DemoPassword123!`
+- **Password:** `Demo@12345`
 - **Quick Action:** On `/login`, click **"Use Seeded Demo Credentials"** and then **Sign In**.
 
 ---
